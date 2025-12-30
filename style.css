@@ -1,0 +1,299 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #795C50;
+}
+
+
+.container {
+    font-family: "Outfit";
+    font-weight: bold;
+    color: #fff;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #c2bbbb !important;
+}
+
+.linha-custom {
+    border: none;
+    border-top: 10px solid #b88974; 
+    opacity: 1;
+}
+
+.carousel-item {
+    height: 150px;
+}
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+@media (min-width: 768px) {
+    .carousel-item {
+        height: 200px;
+    }
+}
+
+#about-txt {
+    color: #795C50;
+    max-width: 700px;
+}
+
+#about-txt h1 {
+    font-weight: bold;
+}
+
+#about-txt p {
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    font-weight: lighter;
+}
+
+.about-img {
+    max-width: 150px;
+    box-shadow: -20px 20px 50px #b89d90;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.about-img:hover {
+    transform: scale(1.05);
+}
+
+#cardapio-header {
+    transition: top 0.3s;
+}
+
+#cardapio-header h2 {
+    color: #795C50;
+    font-weight: bold;
+}
+
+#cardapio-header.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+#cart-icon img {
+    transition: transform 0.3s ease;
+}
+
+#cart-icon.animate {
+    transform: scale(1.2);
+}
+
+@keyframes cart-celebrate {
+    0%   { transform: translateY(0) rotate(0deg) scale(1); }
+    25%  { transform: translateY(-15px) rotate(-10deg) scale(1.2); }
+    50%  { transform: translateY(0) rotate(10deg) scale(1.1); }
+    75%  { transform: translateY(-7px) rotate(-5deg) scale(1.15); }
+    100% { transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+#cart-icon img.celebrate {
+    animation: cart-celebrate 0.6s ease;
+}
+
+#cart-icon {
+    position: relative;
+    display: inline-block;
+}
+
+.confetti {
+    position: absolute;
+    width: var(--size, 6px);
+    height: var(--size, 6px);
+    background-color: var(--color, #f39c12);
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    animation: confetti-fall 0.8s forwards;
+}
+
+@keyframes confetti-fall {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) scale(0);
+        opacity: 0;
+    }
+}
+
+#comidas-h3 {
+    color: #795C50;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+}
+
+#bebidas-h3 {
+    color: #795C50;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+}
+
+#card-txt {
+    color: #795C50;
+}
+
+.btn.btn-cardapio {
+    --bs-btn-bg: #795C50;
+    --bs-btn-border-color: #795C50;
+    --bs-btn-color: #fff;
+
+    --bs-btn-hover-bg: #47352d;
+    --bs-btn-hover-border-color: #47352d;
+    --bs-btn-hover-color: #fff;
+
+    --bs-btn-active-bg: #47352d;
+    --bs-btn-active-border-color: #47352d;
+    --bs-btn-active-color: #fff;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(3px);
+    background: rgba(255,255,255,0.3); /* filtro branco leve */
+    display: flex;
+    justify-content: flex-end;
+    z-index: 1050;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+#cart-overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+#cart-sidebar {
+    width: 350px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+}
+
+#cart-overlay.active #cart-sidebar {
+    transform: translateX(0);
+}
+
+.d-none {
+    display: none !important;
+}
+
+.cart-header h4 {
+    margin: 0;
+    color: #795C50;
+    font-weight: bold;
+}
+
+.cart-footer p {
+    color: #64493d;
+}
+
+#checkout-btn {
+    --bs-btn-bg: #795C50;
+    --bs-btn-border-color: #795C50;
+    --bs-btn-color: #fff;
+
+    --bs-btn-hover-bg: #47352d;
+    --bs-btn-hover-border-color: #47352d;
+    --bs-btn-hover-color: #fff;
+
+    --bs-btn-active-bg: #47352d;
+    --bs-btn-active-border-color: #47352d;
+    --bs-btn-active-color: #fff;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#close-cart {
+    font-size: 1.5rem;
+    line-height: 1;
+    padding: 0 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.cart-item-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#newsletter {
+    background-color: #64493d;
+}
+
+#newsletter p {
+    font-weight: lighter;
+}
+
+#newsletter .form-control {
+    height: 45px;
+}
+
+#newsletter button {
+    --bs-btn-bg: #795C50;
+    --bs-btn-border-color: #795C50;
+    --bs-btn-color: #fff;
+
+    --bs-btn-hover-bg: #47352d;
+    --bs-btn-hover-border-color: #47352d;
+    --bs-btn-hover-color: #fff;
+
+    --bs-btn-active-bg: #47352d;
+    --bs-btn-active-border-color: #47352d;
+    --bs-btn-active-color: #fff;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+    height: 45px;
+}
+
+#footer {
+    background-color: #47352d;
+    font-family: "Outfit"; 
+    color: #fff;
+    padding: 20px 0;
+}

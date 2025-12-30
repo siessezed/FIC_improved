@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="./imagens/favicon.ico">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>FIC</title>
+</head>
+<body>
+
+    <header>
+        <div class="container justify-content-start d-flex align-items-center" id="header">
+            <div class="p-1 m-1">
+                <img src="./imagens/favicon-32x32.png" alt='logo da FIC' class="header-icon">
+            </div>
+            <div class="m-1">
+                <h2>FIC - A sua cafeteria geek favorita!</h2>
+            </div>
+                <nav class="d-flex justify-content-end ms-auto flex-column">
+                        <a class="text-white me-3 text-decoration-none" href="#sobre">Sobre nós</a>
+                        <a class="text-white me-3 text-decoration-none" href="#cardapio">Cardápio</a>
+                        <a class="text-white me-3 text-decoration-none" href="#newsletter">Newsletter</a>
+                </nav>
+        </div>
+    </header>
+    <hr class="linha-custom my-0">
+    <div id="vitrine" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./imagens/hq720.jpg" class="d-block w-100" alt="Surpresa de uva">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./imagens/oqd0dpq4cdeuyoqbhlzg__45598.jpg" class="d-block w-100" alt="Milkshake de morango com chocolate">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./imagens/chocolate-dessert-ball-768x922.jpg" class="d-block w-100" alt="Bola de chocolate mágica">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./imagens/Easy-Italian-Cream-Soda-1200.jpg" class="d-block w-100" alt="Soda italiana">
+            </div>
+        </div>
+    </div>
+
+    <section class="py-5" id="sobre">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <img src="./imagens/cafeteria.jpg" alt="Sobre a FIC" class="img-fluid rounded w-100 about-img">
+                </div>
+                <div class="col-md-7 mt-5 mt-md-0" id="about-txt">
+                    <h1 class="mb-3">Sobre nós</h1>
+                    <hr class="my-3">
+                    <p>
+                        Criada em 2025, a Cafeteria FIC nasceu para unir café de qualidade e o universo geek em um só lugar. 
+                        Aqui, cada detalhe foi pensado para criar experiências únicas, acolhedoras e cheias de personalidade. 
+                        Junto ao nosso ambiente especializado em fazê-lo mais em casa possível, contamos com experiências imersivas 
+                        surpreendentes para cada refeição e também organizamos trívias e sessões de RPG para trazer os seus amigos e se divertir!
+                    </p>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="py-5">
+
+        <div id="cardapio-header" class="d-flex justify-content-between align-items-center py-3 bg-light shadow-sm px-4">
+            <h2 class="m-4 mb-0 mt-0">Cardápio</h2>
+            <div id="cart-icon" class="position-relative m-4 mb-0 mt-0">
+                <img src="./imagens/carrinho.png" alt="carrinho" style="width:40px; cursor:pointer">
+                <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    0
+                </span>
+            </div>
+        </div>
+
+            <div class="container">
+
+                <h3 class="mb-4" id="comidas-h3">Comidas</h3>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/chocolate-dessert-ball-768x922.jpg" class="card-img-top" alt="bola de chocolate mágica">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Não vou aguentar muito tempo</h5>
+                                <p class="card-text fw-lighter">
+                                    Bola mágica de chocolate que revela uma perfeita combinação de brownie com sorvete de baunilha. Só que sem aquela parte irritante de quando o personagem com poderes de defesa diz que "não vai aguentar por muito tempo".
+                                </p>
+                                <p class="fw-bold">R$24,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/era_ele_esse_tempo_todo.jpg" class="card-img-top" alt="surpresa de uva">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Era ele esse tempo todo</h5>
+                                <p class="card-text fw-lighter">
+                                    Já viu aquele filme ou série que revela que o mocinho era o vilão esse tempo todo? É esse choque que a nossa deliciosa surpresa de uva traz ao seu paladar.
+                                </p>
+                                <p class="fw-bold">R$16,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/furo-de-roteiro.jpg" class="card-img-top" alt="donuts">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Furo de roteiro</h5>
+                                <p class="card-text fw-lighter">
+                                    Aquela franquia de filmes que nós sabemos que é cheia de furos de roteiros, mas adoramos mesmo assim... Porém nossos donuts são feitos com muito cuidado, ao contrário desses roteiros.
+                                </p>
+                                <p class="fw-bold">R$24,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/terra-à-vista.jpg" class="card-img-top" alt="mousse de limão">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Terra à vista</h5>
+                                <p class="card-text fw-lighter">
+                                    Ahoy, capitão! Esse mousse de limão já é refrescante por si só, porém nossas poppings de blue lemonade exclusivas trazem o frescor da água cristalina do mar!
+                                </p>
+                                <p class="fw-bold">R$30,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/final-fechado.jpg" class="card-img-top" alt="esfiha fechada">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Final fechado</h5>
+                                <p class="card-text fw-lighter">
+                                    A sensação de concluir aquela série, com um final de conecta todas as pontas soltas que faltavam... Ou só estavam com medo de ter a série cancelada e fizeram um final fechado logo. Nossas esfihas fechadas contam com sabores diversos, como carne, calabresa e muito mais!
+                                </p>
+                                <p class="fw-bold">R$15,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/final-aberto.jpg" class="card-img-top" alt="esfiha aberta">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Final aberto</h5>
+                                <p class="card-text fw-lighter">
+                                    Quando o filme tá no auge, os personagens estão prestes a lutar e acabar com a raça do vilão, e aí... Já acabou?! Como assim?! Nossas esfihas abertas contam com sabores diversos, como carne, calabresa e muito mais!
+                                </p>
+                                <p class="fw-bold">R$15,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="mb-4 mt-4" id="bebidas-h3">Bebidas</h3>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/comédia-romântica.jpg" class="card-img-top" alt="milkshake de morango com chocolate">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Comédia romântica</h5>
+                                <p class="card-text fw-lighter">
+                                    Aquelas comédias que adocicam nosso coração... Um milkshake que traz o sabor romântico do morango junto do sabor divertido do chocolate!
+                                </p>
+                                <p class="fw-bold">R$24,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/episódio_na_praia.jpg" class="card-img-top" alt="soda italiana">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Episódio na praia</h5>
+                                <p class="card-text fw-lighter">
+                                    O clássico que quase sempre tem nos animes, uma leve comédia para relaxar! Nossas sodas italianas vem em diversos sabores de maçã verde, morango, laranja e muito mais!
+                                </p>
+                                <p class="fw-bold">R$20,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/quarta-feira.jpg" class="card-img-top" alt="pink lemonade">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Quarta-feira</h5>
+                                <p class="card-text fw-lighter">
+                                    Nas quartas usamos rosa, mas a nossa refrescante limonada rosa com doces toques de framboesa podem ser pedidas no dia que você desejar!
+                                </p>
+                                <p class="fw-bold">R$15,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/gêmeo-bom.jpg" class="card-img-top" alt="latte macchiato">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Gêmeo bom</h5>
+                                <p class="card-text fw-lighter">
+                                    Sempre tem o mais bonzinho entre os dois gêmeos, aquele que o público protege a todo custo por ser adorável. Nosso latte macchiato traz exatamente esse sentimento: de coração aquecido.
+                                </p>
+                                <p class="fw-bold">R$24,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/gêmeo-mal.jpg" class="card-img-top" alt="café com canela">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Gêmeo mal</h5>
+                                <p class="card-text fw-lighter">
+                                    Em contraste com o gêmeo do bem, sempre tem o gêmeo do mal: ou ele serve de vilão ou serve como aquele alívio cômico que tá sempre dando um jeito de atrapalhar todo mundo. Para isso, trazemos nosso café com canela e laranja, uma combinação que pode lhe surpreender.
+                                </p>
+                                <p class="fw-bold">R$24,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="./imagens/gore.jpg" class="card-img-top" alt="bloody mary">
+                            <div class="card-body" id="card-txt">
+                                <h5 class="card-title fw-bold">Gore</h5>
+                                <p class="card-text fw-lighter">
+                                    Um elemento muito usado em filmes de terror que não se contentam apenas com os sustos e que sempre requer muito CGI. Nossa bloody mary é preparada não pra te aterrorizar, mas com certeza pra te surpreender com a mistura de sabores.
+                                </p>
+                                <p class="fw-bold">R$30,00</p>
+                                <button class="btn btn-cardapio add-to-cart">Adicionar ao carrinho</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart-overlay">
+        <div id="cart-sidebar">
+            <div class= "cart-header d-flex justify-content-between align-items-center p-3 border-bottom">
+                <h4>Carrinho</h4>
+                <button id="close-cart" class="btn btn-light">&times;</button>
+            </div>
+
+            <div id="cart-items" class="p-3">
+                <!-- produtos serão adicionados aqui via JS -->
+            </div>
+
+            <div class="cart-footer p-3 border-top">
+                <p class="fw-bold">Total: R$ <span id="cart-total">0,00</span></p>
+                <button id="checkout-btn" class="btn btn-success w-100">Finalizar compra</button>
+
+            </div>
+        </div>
+    </div>
+
+    <section id="newsletter" class="py-3">
+        <div class="container" id="newsletter">
+
+            <h1 class="mb-3">Newsletter</h1>
+
+            <p class="mb-4">
+                Inscreva-se para receber notícias do mundo geek, novidades exclusivas e promoções especiais da FIC diretamente no seu e-mail ou WhatsApp!
+            </p>
+
+            <form id="newsletter-form" class="row g-3">
+                <div class="col-12 col-md-3">
+                    <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+                <div class="col-12 col-md-3">
+                    <input type="email" class="form-control" id="email" name="email" placeholder="Seu email" required>
+                </div>
+                <div class="col-12 col-md-3">
+                    <input type="text" class="form-control" id="telefone" name="telefone" placeholder="Seu telefone" required>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Cadastrar</button>
+                </div>
+            </form>
+
+            <div id="newsletter-success" class="alert alert-success mt-3 d-none">
+                Seu cadastro foi feito com sucesso!
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center" id="footer">
+        <p id="footer-p">© 2025 FIC - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/jquery.validation/1.16.0/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js" defer></script>
+</body>
+</html>
